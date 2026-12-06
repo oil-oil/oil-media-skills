@@ -1,10 +1,10 @@
 version: 1
 skills:
-  - name: oil-ppt
-    repository: https://github.com/oil-oil/oil-ppt.git
-    source_path: oil-ppt
-    submodule_path: vendor/oil-ppt
-    local_path: skills/oil-ppt
+  - name: oil-slide
+    repository: https://github.com/oil-oil/oil-slide.git
+    source_path: oil-slide
+    submodule_path: vendor/oil-slide
+    local_path: skills/oil-slide
   - name: oil-cover
     repository: https://github.com/oil-oil/oil-cover.git
     source_path: .
