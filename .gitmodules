@@ -1,6 +1,3 @@
-[submodule "vendor/oil-ppt"]
-	path = vendor/oil-ppt
-	url = https://github.com/oil-oil/oil-ppt.git
 [submodule "vendor/oil-cover"]
 	path = vendor/oil-cover
 	url = https://github.com/oil-oil/oil-cover.git
@@ -22,3 +19,6 @@
 [submodule "vendor/oil-tone"]
 	path = vendor/oil-tone
 	url = https://github.com/oil-oil/oil-tone.git
+[submodule "vendor/oil-slide"]
+	path = vendor/oil-slide
+	url = https://github.com/oil-oil/oil-slide.git
