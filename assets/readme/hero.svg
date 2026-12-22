@@ -2,7 +2,7 @@
      width="1200" height="460" viewBox="0 0 1200 460"
      role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">oil-media-skills</title>
-  <desc id="hero-desc">oil 的全流程自媒体创作 Skill 集合：从文案与视觉素材，到剪辑、字幕、封面和发布。右侧为戴圆框眼镜的小人和暖黄色边牧一起整理流程的透明插图。</desc>
+  <desc id="hero-desc">全流程自媒体创作 Skill 集合：从选题、口播，到演示、插图、剪辑、字幕、封面、预检和发布。右侧为戴圆框眼镜的小人和暖黄色边牧一起整理流程的透明插图。</desc>
 
   <defs>
     <pattern id="paper-grid" width="28" height="28" patternUnits="userSpaceOnUse">
@@ -22,53 +22,64 @@
     <g id="title-block" transform="translate(58 48)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
       <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" font-weight="700" letter-spacing="1.1">
         <text x="0" y="18" fill="#514e48">OIL  /  CREATOR WORKFLOW</text>
-        <text x="0" y="49" fill="#7a7469">08 SKILLS · CREATOR TOOLKIT</text>
+        <text x="0" y="49" fill="#7a7469">10 SKILLS · CREATOR TOOLKIT</text>
       </g>
 
       <text x="-3" y="132" fill="#151515" font-size="57" font-weight="780" letter-spacing="-2.3">oil-media-skills</text>
-      <text x="1" y="184" fill="#514e48" font-size="25" font-weight="650">从文案到发布，覆盖自媒体创作流程。</text>
-      <text x="1" y="221" fill="#68635b" font-size="21" font-weight="450">从眼前要做的那一步开始。</text>
+      <text x="1" y="184" fill="#514e48" font-size="25" font-weight="650">从选题、口播到发布，覆盖全流程创作。</text>
+      <text x="1" y="221" fill="#68635b" font-size="21" font-weight="450">可单装任意一步，也可串联成完整流水线。</text>
 
       <g transform="translate(2 262)" font-size="17" font-weight="700">
-        <circle cx="11" cy="10" r="10" fill="#7fa7d8" stroke="#151515" stroke-width="1.5"/>
-        <text x="31" y="16" fill="#514e48">演示</text>
-        <circle cx="109" cy="10" r="10" fill="#78a67f" stroke="#151515" stroke-width="1.5"/>
-        <text x="129" y="16" fill="#514e48">视觉</text>
-        <circle cx="207" cy="10" r="10" fill="#f2c14e" stroke="#151515" stroke-width="1.5"/>
-        <text x="227" y="16" fill="#514e48">文案</text>
+        <circle cx="11" cy="10" r="10" fill="#d88c7f" stroke="#151515" stroke-width="1.5"/>
+        <text x="31" y="16" fill="#514e48">选题</text>
+        <circle cx="115" cy="10" r="10" fill="#f2c14e" stroke="#151515" stroke-width="1.5"/>
+        <text x="135" y="16" fill="#514e48">口播</text>
+        <circle cx="255" cy="10" r="10" fill="#7fa7d8" stroke="#151515" stroke-width="1.5"/>
+        <text x="275" y="16" fill="#514e48">演示</text>
+        <circle cx="359" cy="10" r="10" fill="#78a67f" stroke="#151515" stroke-width="1.5"/>
+        <text x="379" y="16" fill="#514e48">插图</text>
       </g>
 
       <g id="video-workflow" transform="translate(0 328)" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC',sans-serif">
-        <text x="0" y="0" fill="#7a7469" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700" letter-spacing="1">VIDEO WORKFLOW</text>
-        <path d="M12 32H490" fill="none" stroke="#b8b1a5" stroke-width="2"/>
+        <text x="0" y="0" fill="#7a7469" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="14" font-weight="700" letter-spacing="1">CREATOR PIPELINE</text>
+        <path d="M18 32H530" fill="none" stroke="#b8b1a5" stroke-width="2"/>
 
-        <g transform="translate(10 32)">
+        <g transform="translate(18 32)">
           <circle r="10" fill="#151515"/>
-          <text x="0" y="6" text-anchor="middle" fill="#f7f3ea" font-size="13" font-weight="800">1</text>
-          <text x="0" y="39" text-anchor="middle" fill="#151515" font-size="18" font-weight="700">剪辑</text>
+          <text x="0" y="5" text-anchor="middle" fill="#f7f3ea" font-size="13" font-weight="800">1</text>
+          <text x="0" y="38" text-anchor="middle" fill="#151515" font-size="17" font-weight="700">选题</text>
         </g>
-        <path d="M85 32H163" stroke="#151515" stroke-width="2"/>
-        <path d="M156 26L164 32L156 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M46 32H118" stroke="#151515" stroke-width="2"/>
+        <path d="M111 26L119 32L111 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-        <g transform="translate(190 32)">
+        <g transform="translate(146 32)">
+          <circle r="10" fill="#d88c7f" stroke="#151515" stroke-width="1.5"/>
+          <text x="0" y="5" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">2</text>
+          <text x="0" y="38" text-anchor="middle" fill="#151515" font-size="17" font-weight="700">口播</text>
+        </g>
+        <path d="M174 32H246" stroke="#151515" stroke-width="2"/>
+        <path d="M239 26L247 32L239 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <g transform="translate(274 32)">
           <circle r="10" fill="#7fa7d8" stroke="#151515" stroke-width="1.5"/>
-          <text x="0" y="6" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">2</text>
-          <text x="0" y="39" text-anchor="middle" fill="#151515" font-size="18" font-weight="700">字幕</text>
+          <text x="0" y="5" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">3</text>
+          <text x="0" y="38" text-anchor="middle" fill="#151515" font-size="17" font-weight="700">剪辑</text>
         </g>
-        <path d="M265 32H343" stroke="#151515" stroke-width="2"/>
-        <path d="M336 26L344 32L336 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M302 32H374" stroke="#151515" stroke-width="2"/>
+        <path d="M367 26L375 32L367 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 
-        <g transform="translate(370 32)">
+        <g transform="translate(402 32)">
           <circle r="10" fill="#78a67f" stroke="#151515" stroke-width="1.5"/>
-          <text x="0" y="6" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">3</text>
-          <text x="0" y="39" text-anchor="middle" fill="#151515" font-size="18" font-weight="700">封面</text>
+          <text x="0" y="5" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">4</text>
+          <text x="0" y="38" text-anchor="middle" fill="#151515" font-size="17" font-weight="700">字幕封面</text>
         </g>
-        <path d="M445 32H483" stroke="#151515" stroke-width="2"/>
-        <path d="M476 26L484 32L476 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <g transform="translate(510 32)">
+        <path d="M430 32H502" stroke="#151515" stroke-width="2"/>
+        <path d="M495 26L503 32L495 38" fill="none" stroke="#151515" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <g transform="translate(530 32)">
           <circle r="10" fill="#f2c14e" stroke="#151515" stroke-width="1.5"/>
-          <text x="0" y="6" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">4</text>
-          <text x="0" y="39" text-anchor="middle" fill="#151515" font-size="18" font-weight="700">发布</text>
+          <text x="0" y="5" text-anchor="middle" fill="#151515" font-size="13" font-weight="800">5</text>
+          <text x="0" y="38" text-anchor="middle" fill="#151515" font-size="17" font-weight="700">预检发布</text>
         </g>
       </g>
     </g>

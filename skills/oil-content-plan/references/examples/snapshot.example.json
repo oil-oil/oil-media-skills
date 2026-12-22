@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "captured_at": "2026-06-09T00:00:00+08:00",
+    "note": "Synthetic demo snapshot for testing oil-content-plan. Add organic_verified: true (or paid_status: organic_confirmed) on items verified to have no paid boost or sponsorship."
+  },
+  "platforms": {
+    "xiaohongshu": {
+      "captured_at": "2026-06-09T00:00:00+08:00",
+      "items": [
+        {
+          "note_id": "demo-xhs-1",
+          "publish_time": "2026-06-01T18:00:00+08:00",
+          "title": "从 0 到 1 理解 UX 设计：删除确认还是撤销",
+          "views": 1800,
+          "saves": 95,
+          "impressions": 14000,
+          "cover_ctr": "8.2%",
+          "avg_watch_sec": 74,
+          "organic_verified": true
+        }
+      ]
+    },
+    "douyin": {
+      "captured_at": "2026-06-09T00:00:00+08:00",
+      "items": [
+        {
+          "item_id": "demo-dy-1",
+          "publish_time": "2026-06-01T18:00:00+08:00",
+          "title": "从 0 到 1 理解 UX 设计：删除确认还是撤销",
+          "play": 3200,
+          "fav": 110,
+          "complete_5s_rate": "38.5%",
+          "avg_play_duration_str": "1分12秒"
+        }
+      ]
+    },
+    "bilibili": {
+      "captured_at": "2026-06-09T00:00:00+08:00",
+      "items": [
+        {
+          "bvid": "demo-bili-1",
+          "publish_time": "2026-06-01T18:00:00+08:00",
+          "title": "从 0 到 1 理解 UX 设计：删除确认还是撤销",
+          "views": 2400,
+          "favorites": 145,
+          "visitor_play_ratio": "61%",
+          "avg_watch_sec": 128,
+          "paid_status": "organic_confirmed"
+        }
+      ]
+    }
+  }
+}

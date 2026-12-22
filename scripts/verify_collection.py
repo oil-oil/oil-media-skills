@@ -29,14 +29,30 @@ def main() -> int:
         raise RuntimeError(f"invalid sources.yaml: {exc}") from exc
 
     sources = {source.name: source for source in manifest.skills}
-    expected = set(sources)
-    actual = {item.name for item in SKILLS.iterdir() if item.is_symlink()}
+    local_sources = {item.name: item for item in manifest.local_skills}
+    expected = set(sources) | set(local_sources)
+    actual = {item.name for item in SKILLS.iterdir() if item.is_symlink() or item.is_dir()}
     if actual != expected:
         missing = sorted(expected - actual)
         extra = sorted(actual - expected)
         raise RuntimeError(f"skill link mismatch; missing={missing}, extra={extra}")
 
     for item in sorted(SKILLS.iterdir(), key=lambda path: path.name):
+        if item.name in local_sources:
+            if item.is_symlink() or not item.is_dir():
+                raise RuntimeError(f"local skill must be a real directory: {item}")
+            local = local_sources[item.name]
+            expected_dir = (ROOT / local.local_path).resolve()
+            if item.resolve() != expected_dir:
+                raise RuntimeError(f"local skill path mismatch: {item.name} -> {item.resolve()}; expected {expected_dir}")
+            skill_file = item / "SKILL.md"
+            if not skill_file.is_file():
+                raise RuntimeError(f"local skill missing SKILL.md: {item}")
+            declared = read_skill_name(item)
+            if declared != item.name:
+                raise RuntimeError(f"name mismatch: {item.name} != {declared}")
+            print(f"ok {item.name} (local): {item.resolve()}")
+            continue
         if not item.is_symlink():
             continue
         target = item.resolve()

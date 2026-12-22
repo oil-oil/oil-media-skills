@@ -1,5 +1,11 @@
 version: 1
 skills:
+  - name: oil-content-plan
+    status: local
+    local_path: skills/oil-content-plan
+  - name: oil-video-script
+    status: local
+    local_path: skills/oil-video-script
   - name: oil-slide
     repository: https://github.com/oil-oil/oil-slide.git
     source_path: oil-slide

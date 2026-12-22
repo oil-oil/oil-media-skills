@@ -1,0 +1,17 @@
+{
+  "creator_name": "示例创作者",
+  "platforms": {
+    "xiaohongshu": "小红书",
+    "douyin": "抖音",
+    "bilibili": "B 站"
+  },
+  "snapshot_root": "snapshots",
+  "snapshot_globs": [
+    "*.json",
+    "**/cn_platforms_????????.json"
+  ],
+  "unified_db_relpath": null,
+  "creator_doc": null,
+  "analytics_doc": null,
+  "compliance_rules_dir": null
+}

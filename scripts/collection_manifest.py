@@ -26,10 +26,17 @@ class SkillSource:
 
 
 @dataclass(frozen=True)
+class LocalSkill:
+    name: str
+    local_path: str
+
+
+@dataclass(frozen=True)
 class CollectionManifest:
     version: int
     skills: tuple[SkillSource, ...]
     pending: tuple[str, ...]
+    local_skills: tuple[LocalSkill, ...] = ()
 
 
 def normalize_repository_url(value: str) -> str:
@@ -136,6 +143,7 @@ def load_manifest(path: str | Path) -> CollectionManifest:
         )
 
     skills: list[SkillSource] = []
+    local_skills: list[LocalSkill] = []
     pending: list[str] = []
     names: set[str] = set()
     allowed_fields = {
@@ -165,6 +173,15 @@ def load_manifest(path: str | Path) -> CollectionManifest:
                 raise ManifestError(f"待接入的 Skill {name} 缺少 reason")
             pending.append(name)
             continue
+        if entry.get("status") == "local":
+            if not entry.get("local_path"):
+                raise ManifestError(f"内置 Skill {name} 缺少 local_path")
+            forbidden = sorted(set(entry) & {"repository", "source_path", "submodule_path", "reason"})
+            if forbidden:
+                raise ManifestError(f"内置 Skill {name} 不应设置字段：" + ", ".join(forbidden))
+            _validate_relative_path("local_path", entry["local_path"], name)
+            local_skills.append(LocalSkill(name=name, local_path=entry["local_path"]))
+            continue
         missing = sorted(required_fields - set(entry))
         if missing:
             raise ManifestError(f"Skill {name} 缺少字段：" + ", ".join(missing))
@@ -190,4 +207,5 @@ def load_manifest(path: str | Path) -> CollectionManifest:
         version=schema_version,
         skills=tuple(skills),
         pending=tuple(pending),
+        local_skills=tuple(local_skills),
     )
