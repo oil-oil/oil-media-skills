@@ -4,34 +4,32 @@
   <img src="./assets/readme/hero.svg" width="100%" alt="oil-media-skills 全流程自媒体创作 Skill 集合：从选题、口播，到录屏剪辑、字幕、封面、预检与发布。">
 </p>
 
-`oil-media-skills` 是一组覆盖自媒体创作全流程的 Skill，串联起**选题与角度 → 口播 → 演示与插图 → 录屏剪辑与字幕 → 封面、预检与发布**的完整流水线。你可以只安装眼前需要的一个环节，也可以把整套流程组合起来使用。
+`oil-media-skills` 是一组覆盖自媒体创作全流程的 Skill，串联起**选题与角度 → 口播 → 演示与动效视频 → 录屏剪辑与字幕 → 封面、预检与发布**的完整流水线。你可以只安装眼前需要的一个环节，也可以把整套流程组合起来使用。
 
 ## 完整自媒体流水线
 
 ```text
 选题与切入角度 (oil-content-plan)
   ↓
-口播稿 / 书面润色 (oil-video-script / oil-tone)
+口播稿 (oil-video-script)
   ↓
-演示文稿与概念插图 (oil-slide / oil-visual)
+演示文稿与动效视频 (oil-slide / oil-video)
   ↓
-录屏与自动剪辑 + 字幕 (oil-studio-skill 索引 / screen-studio-editor / video-editor / oil-subtitle)
+录屏与自动剪辑 + 字幕 (oil-studio-skill 索引 / video-editor / oil-subtitle)
   ↓
 封面制作 + 发前预检 + 多平台草稿发布 (oil-cover / xhs-check 索引 / video-publisher)
 ```
 
 ## 包含的 Skill
 
-### 本仓内置与聚合（10 个，可直接安装）
+### 本仓内置与聚合（8 个，可直接安装）
 
 | 阶段 | Skill | 来源 | 能帮你完成什么 | 了解更多 |
 | --- | --- | --- | --- | --- |
 | 选题 | `oil-content-plan` | 本仓内置 | 先锁定核心主张，比较同一主题的不同讲法，按同龄窗口核对本地历史基线并维护拍前冻结与发后复盘台账。 | [skills/oil-content-plan](skills/oil-content-plan/README.md) |
 | 口播稿 | `oil-video-script` | 本仓内置 | 支持喂入 3–5 份过往字幕建档个人口语风格，按「语音口喷 + 脚本快检 + 隔离盲审（需宿主支持无上下文子 Agent，否则自动降级自审）」产出自然去 AI 腔的逐字口播稿。 | [skills/oil-video-script](skills/oil-video-script/README.md) |
-| 书面文案 | `oil-tone` | 聚合子仓 | 根据已有事实材料起草或润色文章、演讲、文档与产品介绍，表达自然清楚、不编造经历。 | [oil-tone](https://github.com/oil-oil/oil-tone) |
 | 演示 | `oil-slide` | 聚合子仓 | 把讲述内容做成清楚、可展示的演示文稿，逐页检查；需要时交付 PowerPoint。 | [oil-slide](https://github.com/oil-oil/oil-slide) |
-| 插图 | `oil-visual` | 聚合子仓 | 制作解释概念与流程的漫画墨线图，或供文章、演示和封面排版使用的透明角色插图。 | [oil-visual](https://github.com/oil-oil/oil-visual) |
-| 工程剪辑 | `screen-studio-editor` | 聚合子仓 | 整理 Screen Studio 录屏里的停顿、重讲和补录，也能让演示画面跟上口播。 | [screen-studio-editor](https://github.com/oil-oil/screen-studio-editor) |
+| 动效视频 | `oil-video` | 聚合子仓 | 制作多风格 AI 动效与解说视频，自动看片、听声、查错并交付成片。 | [oil-video](https://github.com/oil-oil/oil-video) |
 | 成片粗剪 | `video-editor` | 聚合子仓 | 剪掉口播视频里的长停顿与废弃重讲，交付剪好的视频和可复核的剪辑记录。 | [video-editor](https://github.com/oil-oil/video-editor) |
 | 字幕 | `oil-subtitle` | 聚合子仓 | 转录并校对中文字幕，预览后加进视频；需要时提供同时间轴的英文字幕文件。 | [oil-subtitle](https://github.com/oil-oil/oil-subtitle) |
 | 封面 | `oil-cover` | 聚合子仓 | 根据视频或脚本制作小红书与 B 站封面，输出适配不同展示位置的三种画幅。 | [oil-cover](https://github.com/oil-oil/oil-cover) |
@@ -59,7 +57,7 @@
 ### 方式二：命令行一键安装
 
 ```bash
-# 安装本仓全部 10 个 Skill
+# 安装本仓全部 8 个 Skill
 npx skills add oil-oil/oil-media-skills --skill '*'
 
 # 按需安装单个内置 Skill
